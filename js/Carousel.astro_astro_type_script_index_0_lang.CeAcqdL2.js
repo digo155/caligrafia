@@ -1,0 +1,1 @@
+import{S as e,N as i,P as n}from"./pagination.qBlpjNBj.js";new e(".swiper",{modules:[i,n],loop:!0,pagination:{el:".swiper-pagination"},navigation:{nextEl:".swiper-button-next",prevEl:".swiper-button-prev"},spaceBetween:16,slidesPerView:1,breakpoints:{640:{slidesPerView:2},1024:{slidesPerView:3}}});
